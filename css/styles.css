@@ -49,7 +49,7 @@ header h1 {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    gap: 1rem;
 }
 
 .navegacion a {
@@ -79,8 +79,8 @@ header h1 {
 }
 
 .seccion-productos {
-    margin: 30px auto;
-    padding: 0 30px;
+    margin: 2rem auto;
+    padding: 0 2rem;
 }
 
 .seccion-productos h2 {
@@ -96,7 +96,7 @@ header h1 {
     list-style: none;
     display: grid;
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 2rem;
 }
 
 .producto-tarjeta {
@@ -128,7 +128,7 @@ header h1 {
 
 .producto-tarjeta h3 {
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 1.25rem;
     font-size: 1.4rem;
 }
 
@@ -143,7 +143,7 @@ header h1 {
     max-width: 300px;
     height: auto;
     border-radius: 6px;
-    margin: 0 auto 20px;
+    margin: 0 auto 1.25rem;
 }
 
 .producto-tarjeta figcaption {
@@ -155,14 +155,14 @@ footer {
     background-color: var(--color-base-oscuro);
     color: var(--color-base-claro);
     padding: 2rem;
-    margin-top: 30px;
+    margin-top: 2rem;
 }
 
 .seccion-contacto {
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 1.25rem;
     align-items: center;
 }
 
@@ -175,17 +175,18 @@ footer {
 }
 
 .seccion-contacto h3 {
-    margin: 20px 0;
+    text-align: center;
+    margin: 1.25rem 0;
     border-bottom: 2px solid var(--color-acento-primario);
 }
 
 .seccion-contacto ul {
     list-style: none;
-    margin-bottom: 20px;
+    margin-bottom: 1.25rem;
 }
 
 .seccion-contacto li {
-    margin-bottom: 8px;
+    margin-bottom: 0.5rem;
 }
 
 .seccion-contacto a {
@@ -202,7 +203,7 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 1rem;
 }
 
 .redes-sociales a {
@@ -222,7 +223,7 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 1rem;
     text-align: center;
 }
 
@@ -272,7 +273,7 @@ footer {
         display: flex;
         flex-direction: row;
         justify-content: center;
-        gap: 30px;
+        gap: 2rem;
     }
 }
 
@@ -305,6 +306,10 @@ footer {
     .seccion-contacto h2 {
         grid-area: titulo;
         text-align: center;
+    }
+
+    .seccion-contacto h3 {
+        text-align: left;
     }
 
     .bloque-contacto {
